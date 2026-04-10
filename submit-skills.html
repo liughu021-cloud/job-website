@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submit Update｜Skills</title>
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="./index.html#skills" aria-label="Back to Skills section">
+          <span class="mark" aria-hidden="true">L</span>
+          <span>LIU Shujian</span>
+        </a>
+        <a class="btn secondary" href="./index.html">Back to site</a>
+      </div>
+
+      <div class="card">
+        <h1>Submit an update for <span id="area-label">SKILLS</span></h1>
+        <p class="muted">Add skills/tools/languages and attach certificates or supporting documents.</p>
+
+        <form id="submit-form" data-area="skills">
+          <input type="hidden" id="area" name="area" value="skills" />
+
+          <div class="row">
+            <div>
+              <label for="full_name">Full name</label>
+              <input id="full_name" name="full_name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+
+          <label for="target">Target subsection</label>
+          <select id="target" name="target" required>
+            <option value="technical">Technical Skills</option>
+            <option value="business">Business Skills</option>
+            <option value="tools">Tools</option>
+            <option value="languages">Languages</option>
+          </select>
+
+          <label for="message">Details</label>
+          <textarea id="message" name="message" placeholder="Example: Add 'Docker' to Tools; Add 'TOEFL 100' to Languages." required></textarea>
+
+          <label for="attachments">Attachments</label>
+          <input id="attachments" name="attachments" type="file" multiple />
+
+          <div class="actions">
+            <button class="btn" type="submit">Submit</button>
+            <a class="btn secondary" href="./index.html#skills">Cancel</a>
+          </div>
+
+          <div id="status" class="status status-warn">Not configured yet.</div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./submit.js"></script>
+  </body>
+</html>
+

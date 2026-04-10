@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submit Project｜Portfolio</title>
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="./index.html#portfolio" aria-label="Back to Portfolio section">
+          <span class="mark" aria-hidden="true">L</span>
+          <span>LIU Shujian</span>
+        </a>
+        <a class="btn secondary" href="./index.html">Back to site</a>
+      </div>
+
+      <div class="card">
+        <h1>Submit a project for <span id="area-label">PORTFOLIO</span></h1>
+        <p class="muted">
+          Fill the fields below and attach any supporting artifacts (report, slides, dataset sample, screenshots). The site will not auto-edit
+          itself—this stores submissions in Drive/Sheet so you can update the website confidently.
+        </p>
+
+        <form id="submit-form" data-area="portfolio">
+          <input type="hidden" id="area" name="area" value="portfolio" />
+
+          <div class="row">
+            <div>
+              <label for="full_name">Full name</label>
+              <input id="full_name" name="full_name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+
+          <label for="target">Target area</label>
+          <select id="target" name="target" required>
+            <option value="new_project_card">Add as a new Project Card</option>
+            <option value="update_existing">Update an existing Project Card</option>
+          </select>
+
+          <label for="project_title">Title & time</label>
+          <input id="project_title" name="project_title" type="text" placeholder="Project Name — YYYY.MM to YYYY.MM" required />
+
+          <label for="problem">Problem</label>
+          <textarea id="problem" name="problem" required></textarea>
+
+          <label for="data">Data</label>
+          <textarea id="data" name="data" required></textarea>
+
+          <label for="approach">Approach</label>
+          <textarea id="approach" name="approach" required></textarea>
+
+          <label for="outcome">Outcome / Impact</label>
+          <textarea id="outcome" name="outcome" required></textarea>
+
+          <label for="contribution">Contribution</label>
+          <textarea id="contribution" name="contribution" required></textarea>
+
+          <label for="links">Links</label>
+          <textarea id="links" name="links" placeholder="GitHub: ...&#10;Demo/Drive: ..."></textarea>
+
+          <label for="attachments">Attachments</label>
+          <input id="attachments" name="attachments" type="file" multiple />
+
+          <div class="actions">
+            <button class="btn" type="submit">Submit</button>
+            <a class="btn secondary" href="./index.html#portfolio">Cancel</a>
+          </div>
+
+          <div id="status" class="status status-warn">Not configured yet.</div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./submit.js"></script>
+  </body>
+</html>
+

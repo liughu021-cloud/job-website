@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submit Resume｜Resume</title>
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="./index.html#resume" aria-label="Back to Resume section">
+          <span class="mark" aria-hidden="true">L</span>
+          <span>LIU Shujian</span>
+        </a>
+        <a class="btn secondary" href="./index.html">Back to site</a>
+      </div>
+
+      <div class="card">
+        <h1>Submit a new resume for <span id="area-label">RESUME</span></h1>
+        <p class="muted">Upload your latest PDF. It will be stored in Google Drive and logged in Google Sheet.</p>
+
+        <form id="submit-form" data-area="resume">
+          <input type="hidden" id="area" name="area" value="resume" />
+
+          <div class="row">
+            <div>
+              <label for="full_name">Full name</label>
+              <input id="full_name" name="full_name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+
+          <label for="target">Target</label>
+          <select id="target" name="target" required>
+            <option value="replace_resume_pdf">Replace resume.pdf on the website (manual step)</option>
+            <option value="store_only">Store in Drive only</option>
+          </select>
+
+          <label for="message">Notes</label>
+          <textarea id="message" name="message" placeholder="Optional notes (what changed, version, etc.)."></textarea>
+
+          <label for="attachments">Resume PDF (required)</label>
+          <input id="attachments" name="attachments" type="file" accept="application/pdf" required />
+
+          <div class="actions">
+            <button class="btn" type="submit">Submit</button>
+            <a class="btn secondary" href="./index.html#resume">Cancel</a>
+          </div>
+
+          <div id="status" class="status status-warn">Not configured yet.</div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./submit.js"></script>
+  </body>
+</html>
+

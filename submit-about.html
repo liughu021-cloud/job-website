@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submit Update｜About</title>
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="./index.html#about" aria-label="Back to About section">
+          <span class="mark" aria-hidden="true">L</span>
+          <span>LIU Shujian</span>
+        </a>
+        <a class="btn secondary" href="./index.html">Back to site</a>
+      </div>
+
+      <div class="card">
+        <h1>Submit an update for <span id="area-label">ABOUT</span></h1>
+        <p class="muted">
+          Use this page to submit text updates and attach supporting files. Your submission will be stored in Google Drive (requires setup).
+        </p>
+
+        <form id="submit-form" data-area="about">
+          <input type="hidden" id="area" name="area" value="about" />
+
+          <div class="row">
+            <div>
+              <label for="full_name">Full name</label>
+              <input id="full_name" name="full_name" type="text" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com" required />
+            </div>
+          </div>
+
+          <label for="target">Target subsection</label>
+          <select id="target" name="target" required>
+            <option value="summary">Summary</option>
+            <option value="education">Education</option>
+            <option value="internship">Internship experience</option>
+            <option value="core_strengths">Core strengths</option>
+          </select>
+
+          <label for="message">What should be updated?</label>
+          <textarea id="message" name="message" placeholder="Paste the revised text, or describe the change you want." required></textarea>
+
+          <label for="attachments">Attachments (PDF/PNG/JPG/ZIP, etc.)</label>
+          <input id="attachments" name="attachments" type="file" multiple />
+
+          <div class="actions">
+            <button class="btn" type="submit">Submit</button>
+            <a class="btn secondary" href="./index.html#about">Cancel</a>
+          </div>
+
+          <div id="status" class="status status-warn">Not configured yet.</div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./submit.js"></script>
+  </body>
+</html>
+

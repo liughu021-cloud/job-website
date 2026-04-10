@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Send Message｜Contact</title>
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="./index.html#contact" aria-label="Back to Contact section">
+          <span class="mark" aria-hidden="true">L</span>
+          <span>LIU Shujian</span>
+        </a>
+        <a class="btn secondary" href="./index.html">Back to site</a>
+      </div>
+
+      <div class="card">
+        <h1>Send a message to <span id="area-label">CONTACT</span></h1>
+        <p class="muted">Attach files if needed (e.g., JD screenshot, reference document). Stored in Google Drive (requires setup).</p>
+
+        <form id="submit-form" data-area="contact">
+  <input type="hidden" id="area" name="area" value="contact" />
+
+  <label for="linkedin_link">LinkedIn URL</label>
+  <input id="linkedin_link" name="linkedin_link" type="url" placeholder="https://www.linkedin.com/in/..." required />
+
+  <label for="github_link">GitHub URL</label>
+  <input id="github_link" name="github_link" type="url" placeholder="https://github.com/..." required />
+
+  <div class="actions">
+    <button class="btn" type="submit">Submit Links</button>
+    <a class="btn secondary" href="./index.html#contact">Cancel</a>
+  </div>
+
+  <div id="status" class="status status-warn">Not configured yet.</div>
+</form>
+      </div>
+    </div>
+
+    <script src="./submit.js"></script>
+  </body>
+</html>
+
